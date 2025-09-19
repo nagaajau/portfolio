@@ -5,7 +5,7 @@ const ProjectsSection = () => {
       title: "Portfolio Chess Board",
       description: "Interactive portfolio navigation system with chess theme",
       tech: ["React", "TypeScript", "Tailwind CSS"],
-      github: "https://github.com/nagaajau/queen-moves-portfolio",
+      github: "https://github.com/nagaajau/portfolio",
      
       status: "Latest"
     },
