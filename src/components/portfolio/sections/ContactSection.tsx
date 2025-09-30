@@ -105,12 +105,12 @@ const ContactSection = () => {
             </div>
           </div>
 
-          <div className="bg-secondary/20 rounded-lg p-6 border border-border">
+          {/* <div className="bg-secondary/20 rounded-lg p-6 border border-border">
             <h3 className="text-xl font-semibold mb-4 text-primary">Response Time</h3>
             <p className="text-muted-foreground">
               I usually reply within 2 hours. For urgent messages, please mention it in the subject.
             </p>
-          </div>
+          </div> */}
 
           
         </div>
