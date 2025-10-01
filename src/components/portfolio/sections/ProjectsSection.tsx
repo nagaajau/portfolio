@@ -23,6 +23,14 @@ const ProjectsSection = () => {
       github: "https://github.com/nagaajau/underrated-a-social-media-for-freshers",
       status: "Featured"
     },
+
+     {
+      title: "Speech Translator",
+      description: "A real-time speech-to-speech translator that listens to English, translates it into another language and speaks the translation aloud.",
+      tech: ["Python", "SpeechRecognition","gTTS","Deep Translator"],
+      github: "https://github.com/nagaajau/Speech-translator",
+      status: ""
+    },
     
   ];
 
